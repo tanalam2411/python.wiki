@@ -5,3 +5,9 @@
 4) https://github.com/jackfrued/python_interview_question
 5) https://awesome-python.com/
 6) https://runestone.academy/runestone/books/published/pythonds/index.html
+
+
+
+
+---
+- https://see.stanford.edu/Course/CS106A/194
