@@ -5,6 +5,8 @@
 4) https://github.com/jackfrued/python_interview_question
 5) https://awesome-python.com/
 6) https://runestone.academy/runestone/books/published/pythonds/index.html
+7) https://www.ics.uci.edu/~pattis/ICS-33/lectures/complexitypython.txt
+
 
 
 
